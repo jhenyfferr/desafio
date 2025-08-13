@@ -6,7 +6,7 @@ DB_CONFIG = {
     'host': 'localhost',
     'user': 'root',
     'password': '1234',
-    'database': 'animais'  # Nome do banco de dados
+    'database': 'empresa_db'  # Nome do banco de dados
 }
 
 def setup_database():
